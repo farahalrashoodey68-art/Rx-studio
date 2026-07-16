@@ -1,0 +1,6 @@
+{
+  "name": "RX Studio",
+  "description": "A professional music studio for Android.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
